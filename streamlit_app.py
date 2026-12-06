@@ -26,24 +26,31 @@ st.subheader("Práticas de Mindfulness e Benefícios Cognitivos")
 
 df = pd.DataFrame({
     "Prática": [
-        "[Respiração Diafragmática](https://youtube.com/shorts/_0M4VMr3dxU?si=csFPkztpcn6uFsEP)",
-        "[Escaneamento Corporal](https://youtu.be/Zzjv7I9OOuw?si=_f_xUP4rrvI7TaD9)",
-        "[Atenção Plena na Caminhada](https://youtu.be/j6B_OVGvxXk?si=jCjViIbqtrSppjBH)",
-        "[Atenção Plena (Mindfulness)](https://youtu.be/wbDsUcjUK38?si=OInczCpMkCn6vY7D)"
+        "Respiração Diafragmática",
+        "Escaneamento Corporal",
+        "Atenção Plena na Caminhada",
+        "Atenção Plena (Mindfulness)"
     ],
-    "Duração Sugerida": [
-        "5 minutos",
-        "15 minutos",
-        "10 minutos",
-        "10 minutos"
-    ],
+    "Duração Sugerida": ["5 minutos", "15 minutos", "10 minutos", "10 minutos"],
     "Foco Principal": [
-        "Redução de estresse agudo",
-        "Consciência interoceptiva",
-        "Regulação atencional",
+        "Redução de estresse e ansiedade",
+        "Consciência corporal e relaxamento",
+        "Regulação atencional em movimento",
         "Foco no momento presente"
+    ],
+    "Vídeo": [
+        "https://youtube.com/shorts/_0M4VMr3dxU?si=csFPkztpo...",
+        "https://youtu.be/Zzjv7I9OOuw?si=_f_xUP4rrvI7TaD9",
+        "https://youtu.be/j6B_OVGvxXk?si=jCjViIbqtrSppjBH",
+        "https://youtu.be/wbDsUcjUK38?si=OInczCpMkCn6vY7..."
     ]
 })
 
-st.dataframe(df, hide_index=True)
+st.dataframe(
+    df,
+    hide_index=True,
+    column_config={
+        "Vídeo": st.column_config.LinkColumn("Acesso", display_text="Assistir")
+    }
+)
 
