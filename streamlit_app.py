@@ -1,5 +1,10 @@
 import streamlit as st
-
+st.set_page_config(
+    page_title="Portal de Neurociência e Saúde Mental",
+    page_icon="🧠",
+    layout="wide",
+    initial_sidebar_state="expanded"
+)
 # -------------------------------------------------
 # 1️⃣ Título da página
 st.title("Portal de Neurociência e Saúde Mental / Mindfulness")                     # Ex.: "Portfólio da Milena"
