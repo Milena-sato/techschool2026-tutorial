@@ -5,6 +5,11 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
+with st.sidebar:
+    st.title("Navegação")
+    st.page_link("streamlit_app.py", label="Início", icon="🧠")
+    st.page_link("pages/1_Artigos_Cientificos.py", label="Artigos Científicos", icon="📚")
+    st.page_link("pages/2_Diario_de_Mindfulness.py", label="Diário de Mindfulness", icon="🧘")
 # -------------------------------------------------
 # 1️⃣ Título da página
 st.title("Portal de Neurociência e Saúde Mental / Mindfulness")                     # Ex.: "Portfólio da Milena"
