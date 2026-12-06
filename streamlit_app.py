@@ -47,30 +47,3 @@ df = pd.DataFrame({
 
 st.markdown(df.to_markdown(index=False))
 
-import pandas as pd
-import streamlit as st
-
-st.title("Artigos e Curiosidades")
-
-df_artigos = pd.DataFrame({
-    "Título": [
-        "[Mindfulness-based stress reduction and neural mechanisms](https://pubmed.ncbi.nlm.nih.gov/)",
-        "[Atenção plena e funções executivas na educação](https://pubmed.ncbi.nlm.nih.gov/)",
-        "[Neuroplasticity induced by meditation practices](https://pubmed.ncbi.nlm.nih.gov/)"
-    ],
-    "Foco": ["Estresse e Amígdala", "Controle Inibitório", "Neuroplasticidade"],
-    "Ano": ["2023", "2024", "2025"]
-})
-
-busca = st.text_input("Filtrar artigos por palavra-chave:")
-
-if busca:
-    # Filtra linhas onde o título ou o foco contenham o texto digitado
-    df_filtrado = df_artigos[
-        df_artigos["Título"].str.contains(busca, case=False) |
-        df_artigos["Foco"].str.contains(busca, case=False)
-    ]
-else:
-    df_filtrado = df_artigos
-
-st.markdown(df_filtrado.to_markdown(index=False))
