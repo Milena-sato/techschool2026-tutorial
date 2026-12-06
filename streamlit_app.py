@@ -45,5 +45,5 @@ df = pd.DataFrame({
     ]
 })
 
-st.markdown(df.to_markdown(index=False))
+st.markdown(df.to_markdown(index=True))
 
