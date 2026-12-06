@@ -1,6 +1,8 @@
 import streamlit as st
 
-st.title("🎈 My new app")
+st.title("🎈 TechSchool 2026 Tutorial Streamlit na cloud-teste")
+st.header("Primeiro cabeçalho", divider=True)
+st.subheader("Meninas Apaixonadas por Tecnologia aprendendo a programar!")
 st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
+    "Primeiro tutorial da Tech School 2026 com Streamlit."
 )
